@@ -4,3 +4,5 @@ icxhwpgo.n0c8  mysql-icx-hwpgo-n0c8  (raw md5 0c8d0847e6af8cc4475d01093e1b4c26, 
 icxltohwpgofull.n1full  mysql-icx-lto-hwpgo-full-n1full  (raw md5 c9fdb14036c174d9296d5fde1bb3d3f5, raw 81935688)
 icxhwpgo.n1c4  mysql-icx-hwpgo-n1c4  (raw md5 9478bb215a915e011334c76e356e5462, raw 79350720)
 icxbase  mysql-icx-base  (raw md5 1eccdf27aa821665d73803624f13cf48, raw 78360424)
+icxltohwpgo.n1c4  mysql-icx-lto-hwpgo-n1c4  (raw md5 4afcb7e787d00f89b8a91505aa3f02d0, raw 82560736)
+icxhwpgo.n1full  mysql-icx-hwpgo-n1full  (raw md5 037f24dd942b0e50b04803d8e846fff7, raw 79184752)
