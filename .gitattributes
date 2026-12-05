@@ -1,0 +1,13 @@
+# These scripts are executed on Linux hosts. A CRLF checkout breaks the shebang with
+# "bad interpreter: No such file or directory", so line endings are pinned to LF regardless of
+# the platform doing the checkout.
+* text=auto eol=lf
+*.sh    text eol=lf
+*.awk   text eol=lf
+*.tcl.in text eol=lf
+*.cnf   text eol=lf
+*.md    text eol=lf
+
+# Binaries and profile archives must never be touched.
+*.gz  binary
+*.tgz binary
