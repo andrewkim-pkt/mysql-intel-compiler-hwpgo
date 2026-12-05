@@ -1,15 +1,15 @@
 # Binaries
 
-The baseline plus every arm that is top-5 by **either** ranking criterion, gzipped.
+The baseline plus all six arms that are top-5 by **either** ranking criterion, gzipped.
 `MANIFEST.txt` carries the **uncompressed** md5 and byte size of each, which is what `md5sum` on
 the decompressed file should match.
 
 The baseline is included deliberately: without it, none of the reported gains can be verified.
 
-## Why eight files and not five
+## Why seven files and not five
 
 The best arm depends on where load sits relative to the throughput knee at ~128 VU, so there are
-two defensible top-5 lists. Four arms appear in both; the union is seven arms plus the baseline.
+two defensible top-5 lists. Four arms appear in both; the union is six arms, plus the baseline.
 
 | file | top-5 by peak (128 VU) | top-5 by mean (6 rungs) | peak NOPM | vs base | mean |
 |---|:--:|:--:|---:|---:|---:|
@@ -19,12 +19,10 @@ two defensible top-5 lists. Four arms appear in both; the union is seven arms pl
 | `mysqld-icxhwpgo.n1full.gz` | 4 | 5 | 1,023,154 | +13.65% | +15.52% |
 | `mysqld-icxhwpgo.n1c8.gz` | 5 | **1** | 1,021,638 | +13.48% | **+20.05%** |
 | `mysqld-icxltohwpgofull.n1full.gz` | — | 4 | 1,007,517 | +11.91% | +15.86% |
-| `mysqld-icxhwpgo.n1c4.gz` | — | — | 1,016,403 | +12.90% | +15.12% |
 | `mysqld-icxbase.gz` | baseline | baseline | 900,307 | — | — |
 
-`icxhwpgo.n1c4` is top-5 by neither metric (rank 7 by peak, 6 by mean) and is included only
-because it was packaged before the final mirrored data was in. It is a perfectly good arm, just not
-a recommended one.
+Every binary here is top-5 by at least one of the two criteria, and four of the six arms are top-5
+by both. Arms that are top-5 by neither are deliberately not shipped.
 
 The error bar at 128 VU is 1.24%, so ranks 2–5 by peak span 0.58pp and are a four-way statistical
 tie. Only rank 1 is separable from that group.
